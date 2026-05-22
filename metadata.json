@@ -1,0 +1,7 @@
+{
+  "name": "Copy of The Creature Circling Below",
+  "description": "An atmospheric image editor powered by Gemini 2.5 Flash Image. Upload photos and use text prompts to transform them with a mysterious, creature-themed or retro aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
